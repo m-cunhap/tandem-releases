@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Beta:** **v0.1.0-alpha.29**  
+> **Latest Beta:** **v0.1.0-alpha.30**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Castlabs EVS VMP-signed Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Castlabs EVS VMP-signed Windows installer
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v0.1.0-alpha.30** | 2026-11-28 | Sprint 7 — Code Signing Prep (), Signed OTA Metadata, R2 Delta Updater & Portable Build (0.1.0-alpha.30) ### Highlights - Azure Trusted ... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.1.0-alpha.30/Tandem-Setup-0.1.0-alpha.30.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v0.1.0-alpha.30/Tandem-Portable-0.1.0-alpha.30.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.1.0-alpha.30) |
 | **v0.1.0-alpha.29** | 2026-11-28 | Sprint 6 — Compiled Windows Native Sidecar (AV Gate) & Schema Freeze (0.1.0-alpha.29) Clears Beta Gate #4 and the Pre-Beta AV/EDR Reputa... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.1.0-alpha.29/Tandem-Setup-0.1.0-alpha.29.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.1.0-alpha.29) |
 | **v0.1.0-alpha.28** | 2026-11-28 | Broadcast Mode v2 (Part 2), UX Glossary & Streamer Audit (Sprint 5) - Local-Wi-Fi Mobile Remote (QR-Paired): Opt-in LAN-only HTTP remote ... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.1.0-alpha.28/Tandem-Setup-0.1.0-alpha.28.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.1.0-alpha.28) |
 | **v0.1.0-alpha.27** | 2026-11-28 | Broadcast Mode v2 (Part 1), Feedback Pipeline & Trust Artifacts (Sprint 4 — Beta Gate #3) - Offline Broadcast QR Code Overlay: Built a ze... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.1.0-alpha.27/Tandem-Setup-0.1.0-alpha.27.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.1.0-alpha.27) |
