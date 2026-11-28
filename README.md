@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Beta:** **v0.2.0-beta.0-rc**  
+> **Latest Beta:** **v0.2.0-beta.1**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Castlabs EVS VMP-signed Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Castlabs EVS VMP-signed Windows installer
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v0.2.0-beta.1** | 2026-11-28 | Tandem Public Beta (0.2.0-beta.1) — Pentest-Cleared Launch & Big Game Matchup TDM2: Pack Welcome to Tandem Public Beta! ### Highlights -... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.1/Tandem-Setup-0.2.0-beta.1.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.1/Tandem-Portable-0.2.0-beta.1.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.2.0-beta.1) |
 | **v0.2.0-beta.0-rc** | 2026-11-28 | Sprint 8 — Sync Channels / Multi-Cluster Groups, Wave 1 SPA Drivers & External Pentest Prep (0.2.0-beta.0-rc) ### Highlights - Sync Chan... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.0-rc/Tandem-Setup-0.2.0-beta.0-rc.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.0-rc/Tandem-Portable-0.2.0-beta.0-rc.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.2.0-beta.0-rc) |
 | **v0.1.0-alpha.30** | 2026-11-28 | Sprint 7 — Code Signing Prep (), Signed OTA Metadata, R2 Delta Updater & Portable Build (0.1.0-alpha.30) ### Highlights - Azure Trusted ... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.1.0-alpha.30/Tandem-Setup-0.1.0-alpha.30.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v0.1.0-alpha.30/Tandem-Portable-0.1.0-alpha.30.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.1.0-alpha.30) |
 | **v0.1.0-alpha.29** | 2026-11-28 | Sprint 6 — Compiled Windows Native Sidecar (AV Gate) & Schema Freeze (0.1.0-alpha.29) Clears Beta Gate #4 and the Pre-Beta AV/EDR Reputa... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.1.0-alpha.29/Tandem-Setup-0.1.0-alpha.29.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.1.0-alpha.29) |
