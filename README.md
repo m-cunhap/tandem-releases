@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Beta:** **v0.1.0-alpha.24**  
+> **Latest Beta:** **v0.1.0-alpha.25**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Castlabs EVS VMP-signed Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Castlabs EVS VMP-signed Windows installer
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v0.1.0-alpha.25** | 2026-11-28 | Security & Privacy Hardening (Sprint 2 — Sweep Complete) - Strict TDM2: Share-Code Validation: Enforces 32 KB payload cap, 12-pane cap, h... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.1.0-alpha.25/Tandem-Setup-0.1.0-alpha.25.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.1.0-alpha.25) |
 | **v0.1.0-alpha.24** | 2026-11-28 | Security & Privacy Hardening (Sprint 1) - Pinned SHA-256 Integrity for Built-In Managed Tor: Pinned official Tor Expert Bundle v16.0.3 (P... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.1.0-alpha.24/Tandem-Setup-0.1.0-alpha.24.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.1.0-alpha.24) |
 | **v0.1.0-alpha.23** | 2026-11-28 | Security & Bundle Hardening: Minified Electron main/preload bundles, disabled production source maps, embedded ASAR integrity resources, ... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.1.0-alpha.23/Tandem-Setup-0.1.0-alpha.23.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.1.0-alpha.23) |
 | **v0.1.0-alpha.22** | 2026-11-28 | Ghost Mode Sync, DuckDuckGo Adapter & Anti-Bot Header Fixes - Fixed Ghost Master / Follower Sync: Added ghostSessionReady to PaneCard's w... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.1.0-alpha.22/Tandem-Setup-0.1.0-alpha.22.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.1.0-alpha.22) |
