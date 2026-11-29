@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Beta:** **v0.2.0-beta.3**  
+> **Latest Beta:** **v0.2.0-beta.4**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Castlabs EVS VMP-signed Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Castlabs EVS VMP-signed Windows installer
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v0.2.0-beta.4** | 2026-11-29 | Sprint 12 — Zero-Custody E2EE Cloud Sync & Hosted TDM2: Short-Link Directory (0.2.0-beta.4) Clears GA Gate #3! ### Highlights - Client-S... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.4/Tandem-Setup-0.2.0-beta.4.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.4/Tandem-Portable-0.2.0-beta.4.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.2.0-beta.4) |
 | **v0.2.0-beta.3** | 2026-11-29 | Sprint 11 — Optional Tandem Accounts & E2EE Cryptographic Spec (0.2.0-beta.3) ### Highlights - Zero-Custody E2EE Cryptographic & Threat-... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.3/Tandem-Setup-0.2.0-beta.3.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.3/Tandem-Portable-0.2.0-beta.3.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.2.0-beta.3) |
 | **v0.2.0-beta.2** | 2026-11-28 | Sprint 10 — Big Game Push, 6 TV Everywhere Cable Adapters & Portable Cloud Sync Evaluation (0.2.0-beta.2) ### Highlights - 6 Cable / TV ... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.2/Tandem-Setup-0.2.0-beta.2.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.2/Tandem-Portable-0.2.0-beta.2.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.2.0-beta.2) |
 | **v0.2.0-beta.1** | 2026-11-28 | Tandem Public Beta (0.2.0-beta.1) — Pentest-Cleared Launch & Big Game Matchup TDM2: Pack Welcome to Tandem Public Beta! ### Highlights -... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.1/Tandem-Setup-0.2.0-beta.1.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.1/Tandem-Portable-0.2.0-beta.1.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.2.0-beta.1) |
