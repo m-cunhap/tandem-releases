@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Beta:** **v0.2.0-beta.7**  
+> **Latest Beta:** **v0.2.0-beta.8**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Castlabs EVS VMP-signed Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Castlabs EVS VMP-signed Windows installer
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v0.2.0-beta.8** | 2026-12-05 | Tandem v0.2.0-beta.8 — Sprint 15 (Reactive OBS Browser Source Overlays & Producer Panic Hooks) ### What's New - Loopback OBS Browser Sour... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.8/Tandem-Setup-0.2.0-beta.8.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.8/Tandem-Portable-0.2.0-beta.8.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.2.0-beta.8) |
 | **v0.2.0-beta.7** | 2026-12-05 | Tandem v0.2.0-beta.7 — Sprint 14 (Beta Lifecycle Gate, Stream Safe Shield, Webcam Pane & Video-Call Sharing · FB-007) ### What's New - Be... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.7/Tandem-Setup-0.2.0-beta.7.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.7/Tandem-Portable-0.2.0-beta.7.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.2.0-beta.7) |
 | **v0.2.0-beta.6** | 2026-12-05 | Tandem v0.2.0-beta.6 — Sprint SRE-1 (Ghost L3 & Workspace Isolation Reliability Sweep · BUG-001 & BUG-002) ### Fixed - BUG-001 (SEV-1) — ... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.6/Tandem-Setup-0.2.0-beta.6.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.6/Tandem-Portable-0.2.0-beta.6.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.2.0-beta.6) |
 | **v0.2.0-beta.5.1** | 2026-12-05 | Tandem v0.2.0-beta.5.1 (Ghost L3 Forensic & Native Anti-Fingerprinting Hotfix) ### Fixed - Eliminated \%TEMP%\tandem-tor-*\ Forensic Trac... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.5.1/Tandem-Setup-0.2.0-beta.5.1.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.5.1/Tandem-Portable-0.2.0-beta.5.1.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.2.0-beta.5.1) |
