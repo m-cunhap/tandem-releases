@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Beta:** **v0.2.0-beta.5**  
+> **Latest Beta:** **v0.2.0-beta.5.1**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Castlabs EVS VMP-signed Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Castlabs EVS VMP-signed Windows installer
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v0.2.0-beta.5.1** | 2026-12-05 | Tandem v0.2.0-beta.5.1 (Ghost L3 Forensic & Native Anti-Fingerprinting Hotfix) ### Fixed - Eliminated \%TEMP%\tandem-tor-*\ Forensic Trac... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.5.1/Tandem-Setup-0.2.0-beta.5.1.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.5.1/Tandem-Portable-0.2.0-beta.5.1.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.2.0-beta.5.1) |
 | **v0.2.0-beta.5** | 2026-11-29 | Tandem v0.2.0-beta.5 — Sprint 13 (Medium-Tier IP Protection & Signed Remote Adapter Manifests · Milestone 2 Complete) ### What's New - Me... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.5/Tandem-Setup-0.2.0-beta.5.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.5/Tandem-Portable-0.2.0-beta.5.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.2.0-beta.5) |
 | **v0.2.0-beta.4** | 2026-11-29 | Sprint 12 — Zero-Custody E2EE Cloud Sync & Hosted TDM2: Short-Link Directory (0.2.0-beta.4) Clears GA Gate #3! ### Highlights - Client-S... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.4/Tandem-Setup-0.2.0-beta.4.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.4/Tandem-Portable-0.2.0-beta.4.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.2.0-beta.4) |
 | **v0.2.0-beta.3** | 2026-11-29 | Sprint 11 — Optional Tandem Accounts & E2EE Cryptographic Spec (0.2.0-beta.3) ### Highlights - Zero-Custody E2EE Cryptographic & Threat-... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.3/Tandem-Setup-0.2.0-beta.3.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.3/Tandem-Portable-0.2.0-beta.3.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.2.0-beta.3) |
