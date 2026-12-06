@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Release:** **v1.0.1**  
+> **Latest Release:** **v1.0.2**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Castlabs EVS VMP-signed Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Castlabs EVS VMP-signed Windows installer
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v1.0.2** | 2026-12-06 | Sprint 24 (#21): Pure compiled RFC 8032 Ed25519 Entitlement Verification inside tandem-sidecar.exe, .NET 8 Native AOT (PublishAot=true) p... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.0.2/Tandem-Setup-1.0.2.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.0.2/Tandem-Portable-1.0.2.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.0.2) |
 | **v1.0.1** | 2026-12-06 | Sprint 23 (#20): Migrated Context Bus matching, entity classification, media parsing & deduplication core into the compiled stripped 64-b... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.0.1/Tandem-Setup-1.0.1.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.0.1/Tandem-Portable-1.0.1.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.0.1) |
 | **v1.0.0-rc.3** | 2026-12-06 | Sprint 22 (#19): Open Beta Soft Launch & Persona Seeding — 100% free & unlocked (PAYWALL_ENFORCEMENT_ENABLED=false), persona-targeted int... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.0.0-rc.3/Tandem-Setup-1.0.0-rc.3.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.0.0-rc.3/Tandem-Portable-1.0.0-rc.3.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.0.0-rc.3) |
 | **v1.0.0-rc.2** | 2026-12-06 | Sprint 21F (#35, #36 — Clears GA Gate #4): Automated Playwright demo capture pipeline (scripts/demo-capture/, 5 workflows x 16:9 & 9:16, ... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.0.0-rc.2/Tandem-Setup-1.0.0-rc.2.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.0.0-rc.2/Tandem-Portable-1.0.0-rc.2.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.0.0-rc.2) |
