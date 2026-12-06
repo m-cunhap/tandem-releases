@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Beta:** **v0.2.0-beta.12**  
+> **Latest Beta:** **v0.2.0-beta.13**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Castlabs EVS VMP-signed Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Castlabs EVS VMP-signed Windows installer
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v0.2.0-beta.13** | 2026-12-06 | Tandem v0.2.0-beta.13 (Sprint 18 — True Un-Copyable Server Boundary & Team Shared Templates) - True Un-Copyable Server-Side Boundary (`wo... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.13/Tandem-Setup-0.2.0-beta.13.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.13/Tandem-Portable-0.2.0-beta.13.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.2.0-beta.13) |
 | **v0.2.0-beta.12** | 2026-12-06 | Tandem v0.2.0-beta.12 (Sprint 17 — Stripe Payment Rails & Ed25519 Entitlements · GA Gate #2) - Cloudflare Worker Billing & Webhook Servic... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.12/Tandem-Setup-0.2.0-beta.12.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.12/Tandem-Portable-0.2.0-beta.12.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.2.0-beta.12) |
 | **v0.2.0-beta.11** | 2026-12-05 | Tandem v0.2.0-beta.11 (Sprint 16C — Track 1A & 1B) - Code-Driven Framer Motion Mini-Previews (#33): Zero-video, theme-aware (Light/Dark +... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.11/Tandem-Setup-0.2.0-beta.11.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.11/Tandem-Portable-0.2.0-beta.11.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.2.0-beta.11) |
 | **v0.2.0-beta.10** | 2026-12-05 | Tandem v0.2.0-beta.10 — Sprint 16B (Pre-GA UX & Meeting Intelligence Polish · FB-003, FB-004 · Milestone 3 Complete) ### What's New - Mee... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.10/Tandem-Setup-0.2.0-beta.10.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.10/Tandem-Portable-0.2.0-beta.10.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.2.0-beta.10) |
