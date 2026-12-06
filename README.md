@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Release (Pre-Release):** **v0.2.0-beta.19**  
+> **Latest Release (Pre-Release):** **v1.0.0-rc.1**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Castlabs EVS VMP-signed Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Castlabs EVS VMP-signed Windows installer
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v1.0.0-rc.1** | 2026-12-06 | Sprint 21E (#41): GA Launch Prep & Release Candidate Hardening (Launch Strategy #6 kit, Terms/Privacy/Refund pages, v1.0.0 release notes,... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.0.0-rc.1/Tandem-Setup-1.0.0-rc.1.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.0.0-rc.1/Tandem-Portable-1.0.0-rc.1.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.0.0-rc.1) |
 | **v0.2.0-beta.19** | 2026-12-06 | Sprint 21D (#38): Broadcast v3.1 — 3-Role Multi-Device Crew Control Room (Producer/Researcher/Host RBAC), -Server Sparkline Data Rail (CS... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.19/Tandem-Setup-0.2.0-beta.19.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.19/Tandem-Portable-0.2.0-beta.19.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.2.0-beta.19) |
 | **v0.2.0-beta.18** | 2026-12-06 | Tandem v0.2.0-beta.18 (Sprint 21C — Broadcast v3.0: L-Bar Studio Engine, 3-Mode Stage & Flagship Presets) - Locked L-Bar Studio Layout En... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.18/Tandem-Setup-0.2.0-beta.18.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.18/Tandem-Portable-0.2.0-beta.18.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.2.0-beta.18) |
 | **v0.2.0-beta.17** | 2026-12-06 | Tandem v0.2.0-beta.17 (Sprint 21B — Adapter Expansion Wave 2+3: 240+ Verified Adapters, >=20 per Category) - Full 240+ Platform Adapter C... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.17/Tandem-Setup-0.2.0-beta.17.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.17/Tandem-Portable-0.2.0-beta.17.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.2.0-beta.17) |
