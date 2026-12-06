@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Release (Pre-Release):** **v0.2.0-beta.17**  
+> **Latest Release (Pre-Release):** **v0.2.0-beta.18**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Castlabs EVS VMP-signed Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Castlabs EVS VMP-signed Windows installer
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v0.2.0-beta.18** | 2026-12-06 | Tandem v0.2.0-beta.18 (Sprint 21C — Broadcast v3.0: L-Bar Studio Engine, 3-Mode Stage & Flagship Presets) - Locked L-Bar Studio Layout En... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.18/Tandem-Setup-0.2.0-beta.18.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.18/Tandem-Portable-0.2.0-beta.18.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.2.0-beta.18) |
 | **v0.2.0-beta.17** | 2026-12-06 | Tandem v0.2.0-beta.17 (Sprint 21B — Adapter Expansion Wave 2+3: 240+ Verified Adapters, >=20 per Category) - Full 240+ Platform Adapter C... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.17/Tandem-Setup-0.2.0-beta.17.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.17/Tandem-Portable-0.2.0-beta.17.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.2.0-beta.17) |
 | **v0.2.0-beta.16** | 2026-12-06 | Tandem v0.2.0-beta.16 (Sprint 21A — Adapter Expansion Wave 1: 49 P1 Built-In Adapters) - 49 Wave 1 P1 Built-In Adapters (`115 -> 164` tot... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.16/Tandem-Setup-0.2.0-beta.16.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.16/Tandem-Portable-0.2.0-beta.16.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.2.0-beta.16) |
 | **v0.2.0-beta.15** | 2026-12-06 | Tandem v0.2.0-beta.15 (Sprint 20 — Platform API Stage 2: Opt-In Local Context Bus API) - Opt-In Loopback Context Bus API (`127.0.0.1` HTT... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.15/Tandem-Setup-0.2.0-beta.15.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v0.2.0-beta.15/Tandem-Portable-0.2.0-beta.15.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v0.2.0-beta.15) |
