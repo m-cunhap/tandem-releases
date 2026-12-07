@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Release:** **v1.4.0**  
+> **Latest Release:** **v1.5.0**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Castlabs EVS VMP-signed Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Castlabs EVS VMP-signed Windows installer
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v1.5.0** | 2026-12-07 | Sprint 33 (v1.5.0): Tandem Fleet Phase F1 (#49 F1A + #50 F1B) — Single-PC 2-4 HDMI Multi-TV orchestration with hardware EDID fingerprint ... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.5.0/Tandem-Setup-1.5.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.5.0/Tandem-Portable-1.5.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.5.0) |
 | **v1.4.0** | 2026-12-07 | Sprint 32 (v1.4.0): Customizable Command Bar & Dockable Sidebar (FB-012, FB-013, FB-014) — decluttered non-streamer default topbar, 1-cli... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.4.0/Tandem-Setup-1.4.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.4.0/Tandem-Portable-1.4.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.4.0) |
 | **v1.3.2** | 2026-12-07 | Sprint SRE-2 (v1.3.2): Fixed BUG-004 / FB-011 (SEV-2 / P1) by portaling the Tandem three-dots overflow menu directly to document.body (fi... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.3.2/Tandem-Setup-1.3.2.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.3.2/Tandem-Portable-1.3.2.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.3.2) |
 | **v1.3.1** | 2026-12-07 | Sprint 31 (v1.3.1): Code-split all 7 heavy modals/overlays + BroadcastStudioLBar via React.lazy() + Suspense and split vendor-react/vendo... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.3.1/Tandem-Setup-1.3.1.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.3.1/Tandem-Portable-1.3.1.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.3.1) |
