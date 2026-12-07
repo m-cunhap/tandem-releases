@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Release:** **v1.1.1**  
+> **Latest Release:** **v1.1.2**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Castlabs EVS VMP-signed Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Castlabs EVS VMP-signed Windows installer
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v1.1.2** | 2026-12-07 | Sprint 27 (#24 — Enterprise Gate): Main-process Org Policy domainAllowlist lockdown at webRequest.onBeforeRequest, will-navigate & setWin... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.1.2/Tandem-Setup-1.1.2.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.1.2/Tandem-Portable-1.1.2.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.1.2) |
 | **v1.1.1** | 2026-12-07 | Sprint 26 (#23 — Enterprise Gate): RFC 7644 SCIM 2.0 user provisioning (/scim/v2/orgs/:orgId/Users), HTTPS-only Corporate SSO config (/ap... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.1.1/Tandem-Setup-1.1.1.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.1.1/Tandem-Portable-1.1.1.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.1.1) |
 | **v1.1.0** | 2026-12-06 | Sprint 25 (#22): Multi-Language Support (FB-008) across 6 priority locales (en, es, pt, fr, de, ja) with OS-locale detection & Settings L... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.1.0/Tandem-Setup-1.1.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.1.0/Tandem-Portable-1.1.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.1.0) |
 | **v1.0.2** | 2026-12-06 | Sprint 24 (#21): Pure compiled RFC 8032 Ed25519 Entitlement Verification inside tandem-sidecar.exe, .NET 8 Native AOT (PublishAot=true) p... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.0.2/Tandem-Setup-1.0.2.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.0.2/Tandem-Portable-1.0.2.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.0.2) |
