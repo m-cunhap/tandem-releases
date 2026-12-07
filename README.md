@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Release:** **v1.2.0**  
+> **Latest Release:** **v1.2.1**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Castlabs EVS VMP-signed Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Castlabs EVS VMP-signed Windows installer
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v1.2.1** | 2026-12-07 | ## Tandem v1.2.1 — SEV-1 Startup Crash Hotfix (`BUG-003`) + QA Remediation ### Critical Fix (`BUG-003` — SEV-1) - Fixed Main-Process Star... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.2.1/Tandem-Setup-1.2.1.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.2.1/Tandem-Portable-1.2.1.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.2.1) |
 | **v1.2.0** | 2026-12-07 | Sprint 29 (v1.2.0): Automated $0 Pre-Enterprise SOC 2 Type I Readiness Gate (10/10 TSC controls), explicit blocked:budget gating for paid... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.2.0/Tandem-Setup-1.2.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.2.0/Tandem-Portable-1.2.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.2.0) |
 | **v1.1.3** | 2026-12-07 | Sprint 28 (#25 — Enterprise Gate): Stage 3 pure WASM (zero host imports) + null-prototype isolated transform plugin sandbox (electron/plu... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.1.3/Tandem-Setup-1.1.3.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.1.3/Tandem-Portable-1.1.3.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.1.3) |
 | **v1.1.2** | 2026-12-07 | Sprint 27 (#24 — Enterprise Gate): Main-process Org Policy domainAllowlist lockdown at webRequest.onBeforeRequest, will-navigate & setWin... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.1.2/Tandem-Setup-1.1.2.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.1.2/Tandem-Portable-1.1.2.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.1.2) |
