@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Release:** **v1.6.0**  
+> **Latest Release:** **v1.6.1**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Castlabs EVS VMP-signed Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Castlabs EVS VMP-signed Windows installer
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v1.6.1** | 2026-12-08 | Sprint 36 (Issue #46): Main-process secureIpcHandle wiring for Remote Crew & Fleet Relay + Sandboxed Plugin Runtime with L1-L3 privacy te... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.6.1/Tandem-Setup-1.6.1.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.6.1/Tandem-Portable-1.6.1.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.6.1) |
 | **v1.6.0** | 2026-12-08 | Sprints 34 & 35 (v1.6.0): Completes the full Tandem Fleet stack — Multi-PC Venue Fleet (4-20 TVs via LAN/Tailscale mDNS), bounded Silent ... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.6.0/Tandem-Setup-1.6.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.6.0/Tandem-Portable-1.6.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.6.0) |
 | **v1.5.0** | 2026-12-07 | Sprint 33 (v1.5.0): Tandem Fleet Phase F1 (#49 F1A + #50 F1B) — Single-PC 2-4 HDMI Multi-TV orchestration with hardware EDID fingerprint ... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.5.0/Tandem-Setup-1.5.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.5.0/Tandem-Portable-1.5.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.5.0) |
 | **v1.4.0** | 2026-12-07 | Sprint 32 (v1.4.0): Customizable Command Bar & Dockable Sidebar (FB-012, FB-013, FB-014) — decluttered non-streamer default topbar, 1-cli... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.4.0/Tandem-Setup-1.4.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.4.0/Tandem-Portable-1.4.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.4.0) |
