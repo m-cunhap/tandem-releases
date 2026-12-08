@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Release:** **v1.7.0**  
+> **Latest Release:** **v1.8.0**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Castlabs EVS VMP-signed Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Castlabs EVS VMP-signed Windows installer
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v1.8.0** | 2026-12-08 | Sprint 37 (Issue #55): Simplified 4-button Sales-Rep Phone Remote (GET /booth-remote), non-disruptive 4 MB chunked HTTP Push-to-Loop uplo... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.8.0/Tandem-Setup-1.8.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.8.0/Tandem-Portable-1.8.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.8.0) |
 | **v1.7.0** | 2026-12-08 | Issues #53 & #54: Zero-chrome local .mp4/.webm/.png/.pdf loop stage (muted by default, captions enabled), Offline Booth Mode banner suppr... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.7.0/Tandem-Setup-1.7.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.7.0/Tandem-Portable-1.7.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.7.0) |
 | **v1.6.1** | 2026-12-08 | Sprint 36 (Issue #46): Main-process secureIpcHandle wiring for Remote Crew & Fleet Relay + Sandboxed Plugin Runtime with L1-L3 privacy te... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.6.1/Tandem-Setup-1.6.1.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.6.1/Tandem-Portable-1.6.1.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.6.1) |
 | **v1.6.0** | 2026-12-08 | Sprints 34 & 35 (v1.6.0): Completes the full Tandem Fleet stack — Multi-PC Venue Fleet (4-20 TVs via LAN/Tailscale mDNS), bounded Silent ... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.6.0/Tandem-Setup-1.6.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.6.0/Tandem-Portable-1.6.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.6.0) |
