@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Release:** **v1.13.0**  
+> **Latest Release:** **v1.13.1**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Castlabs EVS VMP-signed Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Castlabs EVS VMP-signed Windows installer
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v1.13.1** | 2026-12-13 | Sprint 42B (#64, #65): Evergreen /download/win, /download/portable, /release.json, 15-min HMAC-SHA256 signed R2 download URLs, D1 analyti... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.13.1/Tandem-Setup-1.13.1.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.13.1/Tandem-Portable-1.13.1.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.13.1) |
 | **v1.13.0** | 2026-12-13 | Sprint 42 (Issue #60 · Idea #28A): Spawn 2-3 hardware EDID-bound desktop BrowserWindows across monitors sharing one live <150ms Ctrl+K Co... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.13.0/Tandem-Setup-1.13.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.13.0/Tandem-Portable-1.13.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.13.0) |
 | **v1.12.0** | 2026-12-13 | Sprint 41 (Issue #59 · Idea #26B): Push Admin Alerts, Ed25519-signed Instant User/Device Lockout + JWT kill switch over Cloudflare Worker... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.12.0/Tandem-Setup-1.12.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.12.0/Tandem-Portable-1.12.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.12.0) |
 | **v1.11.0** | 2026-12-13 | Sprint 40 (Issue #58 · Idea #26A): Scaffolded secret-isolated private repo m-cunhap/tandem-portal (Cloudflare Pages + Workers + D1, RFC 6... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.11.0/Tandem-Setup-1.11.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.11.0/Tandem-Portable-1.11.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.11.0) |
