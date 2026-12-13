@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Release:** **v1.9.1**  
+> **Latest Release:** **v1.10.0**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Castlabs EVS VMP-signed Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Castlabs EVS VMP-signed Windows installer
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v1.10.0** | 2026-12-13 | Sprint 39 (Issue #57 · Idea #25): Signed/local/OEM brand-manifest.json controlling app name, window title, taskbar/window icon, splash sc... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.10.0/Tandem-Setup-1.10.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.10.0/Tandem-Portable-1.10.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.10.0) |
 | **v1.9.1** | 2026-12-13 | Tandem v1.9.1 — Security Hardening Rollup, LAN Anti-Hijack & v1.9.0 QA Fixes ### Security Audit Remediations (Sprints 21E–38 + SRE-2) - P... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.9.1/Tandem-Setup-1.9.1.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.9.1) |
 | **v1.9.0** | 2026-12-08 | Sprint 38 (Issue #56): Phone-Only Pocket Booth Offline PWA (booth.tandem.app / GET /booth, manifest, SW, Samsung DeX dual-screen & iPhone... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.9.0/Tandem-Setup-1.9.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.9.0/Tandem-Portable-1.9.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.9.0) |
 | **v1.8.0** | 2026-12-08 | Sprint 37 (Issue #55): Simplified 4-button Sales-Rep Phone Remote (GET /booth-remote), non-disruptive 4 MB chunked HTTP Push-to-Loop uplo... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.8.0/Tandem-Setup-1.8.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.8.0/Tandem-Portable-1.8.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.8.0) |
