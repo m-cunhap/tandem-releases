@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Release:** **v1.14.0**  
+> **Latest Release (Pre-Release):** **v2.0.0-rc.1**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Castlabs EVS VMP-signed Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Castlabs EVS VMP-signed Windows installer
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v2.0.0-rc.1** | 2026-12-13 | Sprint 44 (#63 · Milestone 6 Complete): OS-Native Streaming DRM Sidecar Pane (WebView2 PlayReady/Widevine HW 4K on Windows + WKWebView Fa... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.0.0-rc.1/Tandem-Setup-2.0.0-rc.1.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.0.0-rc.1/Tandem-Portable-2.0.0-rc.1.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.0.0-rc.1) |
 | **v1.14.0** | 2026-12-13 | Sprint 43 (#62): 100% on-device WebGPU/MediaPipe/Canvas2D person segmentation compositing the speaker at 30fps over a live Ctrl+K-reactiv... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.14.0/Tandem-Setup-1.14.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.14.0/Tandem-Portable-1.14.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.14.0) |
 | **v1.13.1** | 2026-12-13 | Sprint 42B (#64, #65): Evergreen /download/win, /download/portable, /release.json, 15-min HMAC-SHA256 signed R2 download URLs, D1 analyti... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.13.1/Tandem-Setup-1.13.1.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.13.1/Tandem-Portable-1.13.1.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.13.1) |
 | **v1.13.0** | 2026-12-13 | Sprint 42 (Issue #60 · Idea #28A): Spawn 2-3 hardware EDID-bound desktop BrowserWindows across monitors sharing one live <150ms Ctrl+K Co... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v1.13.0/Tandem-Setup-1.13.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v1.13.0/Tandem-Portable-1.13.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v1.13.0) |
