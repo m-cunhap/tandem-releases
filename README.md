@@ -1,14 +1,15 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Release:** **v2.4.0**  
+> **Latest Release:** **v2.4.1**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
-This public repository hosts compiled, Castlabs EVS VMP-signed Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
+This public repository hosts compiled, Stock Electron `^45.5.0` + `@electron/fuses`-hardened Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
 
 ## Chronological Release Index (Newest First)
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v2.4.1** | 2026-12-14 | What's New in Tandem v2.4.1 Security hardening, keyboard shortcut fixes, and an updated Help Center for the v2.4 series. - Keyboard Short... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.4.1/Tandem-Setup-2.4.1.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.4.1) |
 | **v2.4.0** | 2026-12-14 | Sprint 48 (#69, Milestone 7 Finale): Optional on-demand SHA-256-pinned ONNX/WebGPU YOLO11n & YOLOv8n-seg visual AI packs (0 MB bundled, 0... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.4.0/Tandem-Setup-2.4.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.4.0/Tandem-Portable-2.4.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.4.0) |
 | **v2.3.0** | 2026-12-14 | Sprint 47 (#68): Deterministic zero-token local .exe follower drivers (LibreOffice, Blender, GIMP, Audacity) strictly using execFile + sh... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.3.0/Tandem-Setup-2.3.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.3.0/Tandem-Portable-2.3.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.3.0) |
 | **v2.2.0** | 2026-12-14 | Sprint 46 (#67): Ctrl+Shift+S Region Snip Offline WinRT OCR (<500ms, 0 network calls, L2/L3 blocked), Windows Explorer right-click & stri... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.2.0/Tandem-Setup-2.2.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.2.0/Tandem-Portable-2.2.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.2.0) |
