@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Release:** **v2.4.4**  
+> **Latest Release:** **v2.4.5**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Stock Electron `^45.5.0` + `@electron/fuses`-hardened Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Stock Electron `^45.5.0` + `@electron/fus
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v2.4.5** | 2026-12-14 | ## Tandem v2.4.5 — Sprint SRE-3 Hotfix (`BUG-006`, `BUG-007`, `BUG-008`) ### Fixed - First-Launch RAM & Freeze Fix (`BUG-006` — SEV-2 / P... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.4.5/Tandem-Setup-2.4.5.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.4.5/Tandem-Portable-2.4.5.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.4.5) |
 | **v2.4.4** | 2026-12-14 | Sprint 48B (#75): Hard cutover from Castlabs Widevine VMP to Tandem's embedded OS-Native Streaming DRM sidecar (ICoreWebView2Controller) ... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.4.4/Tandem-Setup-2.4.4.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.4.4/Tandem-Portable-2.4.4.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.4.4) |
 | **v2.4.3** | 2026-12-14 | ## Tandem v2.4.3 — SRE Hotfix (`BUG-005`): Fix Streaming Master Generic Brand Sync Regression ### Fixed (`BUG-005` — SEV-2 / P1) - Stoppe... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.4.3/Tandem-Setup-2.4.3.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.4.3/Tandem-Portable-2.4.3.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.4.3) |
 | **v2.4.2** | 2026-12-14 | What's New in Tandem v2.4.2 Introduces the High-Density Markets Terminal (<GO>) preset workspace powered by your own live feeds and login... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.4.2/Tandem-Setup-2.4.2.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.4.2) |
