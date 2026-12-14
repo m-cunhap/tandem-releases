@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Release:** **v2.5.0**  
+> **Latest Release:** **v2.5.1**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Stock Electron `^45.5.0` + `@electron/fuses`-hardened Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Stock Electron `^45.5.0` + `@electron/fus
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v2.5.1** | 2026-12-14 | Sprint 49B (#70): Hardened zero-dependency i18n engine across 6 locales (en, es, pt, fr, de, ja) with dynamic import() lazy locale packs ... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.5.1/Tandem-Setup-2.5.1.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.5.1/Tandem-Portable-2.5.1.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.5.1) |
 | **v2.5.0** | 2026-12-14 | Sprint 49 (#79, FB-016..FB-024): Lightweight zero-webview first-start Welcome canvas + 3-step visual tutorial, decluttered tooltip-driven... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.5.0/Tandem-Setup-2.5.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.5.0/Tandem-Portable-2.5.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.5.0) |
 | **v2.4.5** | 2026-12-14 | ## Tandem v2.4.5 — Sprint SRE-3 Hotfix (`BUG-006`, `BUG-007`, `BUG-008`) ### Fixed - First-Launch RAM & Freeze Fix (`BUG-006` — SEV-2 / P... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.4.5/Tandem-Setup-2.4.5.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.4.5/Tandem-Portable-2.4.5.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.4.5) |
 | **v2.4.4** | 2026-12-14 | Sprint 48B (#75): Hard cutover from Castlabs Widevine VMP to Tandem's embedded OS-Native Streaming DRM sidecar (ICoreWebView2Controller) ... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.4.4/Tandem-Setup-2.4.4.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.4.4/Tandem-Portable-2.4.4.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.4.4) |
