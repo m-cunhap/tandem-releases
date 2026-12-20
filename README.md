@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Release:** **v2.7.4**  
+> **Latest Release:** **v2.7.5**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Stock Electron `^45.5.0` + `@electron/fuses`-hardened Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Stock Electron `^45.5.0` + `@electron/fus
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v2.7.5** | 2026-12-20 | Sprint 51C (#89): Live 7-Step In-App Broadcast Studio Spotlight Tour. Expands CoachmarkOverlay into a lazy-loaded opaque z-[9999] Portal ... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.7.5/Tandem-Setup-2.7.5.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.7.5/Tandem-Portable-2.7.5.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.7.5) |
 | **v2.7.4** | 2026-12-20 | Sprint 51B (#84, Idea #41): Borderless / Auto-Hide Pane Headers (Terminal Mode & Ctrl+Shift+H). Adds 3-state paneHeaderMode (visible / au... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.7.4/Tandem-Setup-2.7.4.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.7.4/Tandem-Portable-2.7.4.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.7.4) |
 | **v2.7.3** | 2026-12-20 | Sprint 51A (#83) Educational Whiteboard & Shell UX Polish (renamed from 51B -> 51A) plus Broadcast Studio v3 L-Bar QA fixes: QA-EDU-01 (c... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.7.3/Tandem-Setup-2.7.3.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.7.3/Tandem-Portable-2.7.3.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.7.3) |
 | **v2.7.2** | 2026-12-20 | Sprint SRE-5 (#85) reliability fixes: BUG-009 (Native .exe docking multi-process HWND resolution + browser docking blocklist with 1-click... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.7.2/Tandem-Setup-2.7.2.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.7.2/Tandem-Portable-2.7.2.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.7.2) |
