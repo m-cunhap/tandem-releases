@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Release:** **v2.11.0**  
+> **Latest Release:** **v2.12.0**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Stock Electron `^45.5.0` + `@electron/fuses`-hardened Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Stock Electron `^45.5.0` + `@electron/fus
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v2.12.0** | 2026-12-20 | Tandem v2.12.0 — Sprint 56: Element Lock / Smart DOM Viewport Framing (FB-037 · #88) - Commit: `f709d39` (`m-cunhap/tandem`) - Point-and-... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.12.0/Tandem-Setup-2.12.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.12.0/Tandem-Portable-2.12.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.12.0) |
 | **v2.11.0** | 2026-12-20 | Tandem v2.11.0 — Sprint 55: Non-Destructive Unified Local & Cross-Pane Search Screen (FB-028 / Idea #31B Phase 1) - Commit: `1f34951` (`m... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.11.0/Tandem-Setup-2.11.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.11.0/Tandem-Portable-2.11.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.11.0) |
 | **v2.10.0** | 2026-12-20 | Sprint 54 (#86): Shell Ergonomics, Auto-Hide Command Bar, Typography & Brand/Upgrade Polish (FB-026, FB-027, FB-034..036). Includes short... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.10.0/Tandem-Setup-2.10.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.10.0/Tandem-Portable-2.10.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.10.0) |
 | **v2.7.5** | 2026-12-20 | Sprint 51C (#89): Live 7-Step In-App Broadcast Studio Spotlight Tour. Expands CoachmarkOverlay into a lazy-loaded opaque z-[9999] Portal ... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.7.5/Tandem-Setup-2.7.5.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.7.5/Tandem-Portable-2.7.5.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.7.5) |
