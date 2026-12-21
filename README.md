@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Release:** **v2.12.1**  
+> **Latest Release:** **v2.13.0**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Stock Electron `^45.5.0` + `@electron/fuses`-hardened Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Stock Electron `^45.5.0` + `@electron/fus
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v2.13.0** | 2026-12-21 | ## Tandem v2.13.0 — Sprint 57: Hybrid Dual-Mode Web / Desktop .exe Adapters & OS URI Followers (Idea #42 · #90) - Commit: `ba65132` (`m-c... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.13.0/Tandem-Setup-2.13.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.13.0/Tandem-Portable-2.13.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.13.0) |
 | **v2.12.1** | 2026-12-21 | What's New in Tandem v2.12.1 (Security & Reliability Patch) - Privacy & OAuth Popup Isolation: Hardened OAuth child popups so Private (L1... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.12.1/Tandem-Setup-2.12.1.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.12.1/Tandem-Portable-2.12.1.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.12.1) |
 | **v2.12.0** | 2026-12-20 | Tandem v2.12.0 — Sprint 56: Element Lock / Smart DOM Viewport Framing (FB-037 · #88) - Commit: `f709d39` (`m-cunhap/tandem`) - Point-and-... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.12.0/Tandem-Setup-2.12.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.12.0/Tandem-Portable-2.12.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.12.0) |
 | **v2.11.0** | 2026-12-20 | Tandem v2.11.0 — Sprint 55: Non-Destructive Unified Local & Cross-Pane Search Screen (FB-028 / Idea #31B Phase 1) - Commit: `1f34951` (`m... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.11.0/Tandem-Setup-2.11.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.11.0/Tandem-Portable-2.11.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.11.0) |
