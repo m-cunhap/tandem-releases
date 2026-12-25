@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Release:** **v2.15.0**  
+> **Latest Release:** **v2.15.1**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Stock Electron `^45.5.0` + `@electron/fuses`-hardened Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Stock Electron `^45.5.0` + `@electron/fus
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v2.15.1** | 2026-12-25 | Tandem v2.15.1 — Sprint SRE-6A: Systemic Reliability, 4-Layer Metadata Pipeline, 6-Locale Sweep & YOLO Rollback (#93) Resolves 14 field-a... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.15.1/Tandem-Setup-2.15.1.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.15.1/Tandem-Portable-2.15.1.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.15.1) |
 | **v2.15.0** | 2026-12-21 | ## Tandem v2.15.0 — Sprint 59: Broadcast Pro Part 2 (Milestone 11 Complete · GA Gate · #92) - Commit: `53a51bd` (`m-cunhap/tandem`) - Sma... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.15.0/Tandem-Setup-2.15.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.15.0/Tandem-Portable-2.15.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.15.0) |
 | **v2.14.0** | 2026-12-21 | ## Tandem v2.14.0 — Sprint 58: Broadcast Pro Production Suite Part 1 (Idea #43A · #91) - Commit: `e8e0d9b` (`m-cunhap/tandem`) - Studio M... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.14.0/Tandem-Setup-2.14.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.14.0/Tandem-Portable-2.14.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.14.0) |
 | **v2.13.0** | 2026-12-21 | ## Tandem v2.13.0 — Sprint 57: Hybrid Dual-Mode Web / Desktop .exe Adapters & OS URI Followers (Idea #42 · #90) - Commit: `ba65132` (`m-c... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.13.0/Tandem-Setup-2.13.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.13.0/Tandem-Portable-2.13.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.13.0) |
