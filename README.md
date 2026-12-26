@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Release:** **v2.17.0**  
+> **Latest Release:** **v2.17.1**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Stock Electron `^45.5.0` + `@electron/fuses`-hardened Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Stock Electron `^45.5.0` + `@electron/fus
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v2.17.1** | 2026-12-26 | Security & reliability patch release remediating all 38 findings from the Milestone 11-12 (Sprints 57-61 & SRE-6A/6B) audit. ### Security... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.17.1/Tandem-Setup-2.17.1.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.17.1/Tandem-Portable-2.17.1.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.17.1) |
 | **v2.17.0** | 2026-12-26 | Tandem v2.17.0 — Sprint 61 (Discovery Spike + Broadcast Studio v4 & Smart TV Local Web App Export · #96) ### Highlights - Phase 0 Researc... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.17.0/Tandem-Setup-2.17.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.17.0/Tandem-Portable-2.17.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.17.0) |
 | **v2.16.0** | 2026-12-26 | Tandem v2.16.0 — Sprint 60: Full-Project UI/UX Self-Critique & Shell Simplification (#95) Resolves all 11 Beta Tester UX & shell simplifi... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.16.0/Tandem-Setup-2.16.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.16.0/Tandem-Portable-2.16.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.16.0) |
 | **v2.15.2** | 2026-12-25 | Tandem v2.15.2 — Sprint SRE-6B: Broadcast Studio UX Benchmark, Inline Configurability & Companion Teleprompter (#94) Resolves all 4 Broad... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.15.2/Tandem-Setup-2.15.2.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.15.2/Tandem-Portable-2.15.2.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.15.2) |
