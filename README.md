@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Release:** **v2.17.6**  
+> **Latest Release:** **v2.18.0**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Stock Electron `^45.5.0` + `@electron/fuses`-hardened Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Stock Electron `^45.5.0` + `@electron/fus
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v2.18.0** | 2026-12-26 | Tandem v2.18.0 (Sprint SRE-9 — Full-Surface Reliability & Broadcast/Auth/Shell Parity) - Track B (Docking, Native App Sensor & WebView2 D... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.18.0/Tandem-Setup-2.18.0.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.18.0/Tandem-Portable-2.18.0.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.18.0) |
 | **v2.17.6** | 2026-12-26 | Tandem v2.17.6 — Sprint SRE-8 (WebView2 DRM Focus/Allowlist, Microsoft POST Auth, Google OAuth, Per-Pane Session Override, Steam Clarity ... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.17.6/Tandem-Setup-2.17.6.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.17.6/Tandem-Portable-2.17.6.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.17.6) |
 | **v2.17.5** | 2026-12-26 | Tandem v2.17.5 — Sprint 61B (Settings Cloud Coming Soon Gate, Developer Accordion & `?` Hover Help Callouts · #99 · FB-073) ### Highlight... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.17.5/Tandem-Setup-2.17.5.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.17.5/Tandem-Portable-2.17.5.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.17.5) |
 | **v2.17.4** | 2026-12-26 | Patch release remediating all 30 findings from the Sprint SRE-7, Hybrid Web + Desktop (.exe), and Element Lock audit. ### What's Fixed - ... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.17.4/Tandem-Setup-2.17.4.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.17.4/Tandem-Portable-2.17.4.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.17.4) |
