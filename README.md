@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Release:** **v2.17.4**  
+> **Latest Release:** **v2.17.5**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Stock Electron `^45.5.0` + `@electron/fuses`-hardened Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Stock Electron `^45.5.0` + `@electron/fus
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v2.17.5** | 2026-12-26 | Tandem v2.17.5 — Sprint 61B (Settings Cloud Coming Soon Gate, Developer Accordion & `?` Hover Help Callouts · #99 · FB-073) ### Highlight... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.17.5/Tandem-Setup-2.17.5.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.17.5/Tandem-Portable-2.17.5.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.17.5) |
 | **v2.17.4** | 2026-12-26 | Patch release remediating all 30 findings from the Sprint SRE-7, Hybrid Web + Desktop (.exe), and Element Lock audit. ### What's Fixed - ... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.17.4/Tandem-Setup-2.17.4.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.17.4/Tandem-Portable-2.17.4.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.17.4) |
 | **v2.17.3** | 2026-12-26 | Tandem v2.17.3 — Sprint SRE-7 (Reliability & Isolation Hotfix) Resolves 1 SEV-1 session-isolation defect and 3 SEV-2 regressions reported... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.17.3/Tandem-Setup-2.17.3.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.17.3/Tandem-Portable-2.17.3.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.17.3) |
 | **v2.17.2** | 2026-12-26 | ## Tandem v2.17.2 — Urgent SEV-1 Startup Hotfix (`BUG-032`) ### Critical Fix (`BUG-032` — SEV-1 / P0) - Fixed `v2.17.1` Startup Failure (... | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.17.2/Tandem-Setup-2.17.2.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.17.2/Tandem-Portable-2.17.2.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.17.2) |
