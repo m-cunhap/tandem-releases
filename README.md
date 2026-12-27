@@ -1,6 +1,6 @@
 # Tandem Releases (Official Binary Mirror)
 
-> **Latest Release:** **v2.18.3**  
+> **Latest Release:** **v2.18.4**  
 > **OTA Feeds:** `https://tandem-updates.marsoncunha.workers.dev/beta/` · `https://tandem-updates.marsoncunha.workers.dev/alpha/`
 
 This public repository hosts compiled, Stock Electron `^45.5.0` + `@electron/fuses`-hardened Windows installers (`Tandem-Setup-*.exe`), standalone portable builds (`Tandem-Portable-*.exe`), `.blockmap` delta files, and Ed25519-signed `latest.yml` / `latest.yml.sig` manifests for **Tandem** (source code lives in the private `m-cunhap/tandem` repository).
@@ -9,6 +9,7 @@ This public repository hosts compiled, Stock Electron `^45.5.0` + `@electron/fus
 
 | Version | Date (UTC) | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **v2.18.4** | 2026-12-27 | Tandem v2.18.4 (verified by boot-attestation-2.18.4.json). | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.18.4/Tandem-Setup-2.18.4.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.18.4/Tandem-Portable-2.18.4.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.18.4) |
 | **v2.18.3** | 2026-12-27 | Tandem v2.18.3 (verified by boot-attestation-2.18.3.json). | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.18.3/Tandem-Setup-2.18.3.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.18.3/Tandem-Portable-2.18.3.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.18.3) |
 | **v2.18.2** | 2026-12-27 | Tandem v2.18.2 (verified by boot-attestation-2.18.2.json). | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.18.2/Tandem-Setup-2.18.2.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.18.2/Tandem-Portable-2.18.2.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.18.2) |
 | **v2.18.1** | 2026-12-27 | Tandem v2.18.1 (verified by boot-attestation-2.18.1.json). | [Setup](https://github.com/m-cunhap/tandem-releases/releases/download/v2.18.1/Tandem-Setup-2.18.1.exe) · [Portable](https://github.com/m-cunhap/tandem-releases/releases/download/v2.18.1/Tandem-Portable-2.18.1.exe) · [Notes](https://github.com/m-cunhap/tandem-releases/releases/tag/v2.18.1) |
